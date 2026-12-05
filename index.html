@@ -67,6 +67,7 @@ h2{font:600 30px/1.15 var(--serif);margin-bottom:6px}
 .rev{margin-top:18px;padding:26px 20px;border-radius:24px;text-align:center;background:linear-gradient(135deg,rgba(200,36,47,.28),rgba(255,255,255,.05));border:1px solid var(--line)}
 .stars{color:var(--copper);font-size:26px;letter-spacing:6px}
 .rev p{color:var(--mist);margin:10px 0 18px}
+.revrow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.revrow a{padding:14px 4px;border-radius:14px;font-weight:700;font-size:15px;text-align:center;background:linear-gradient(135deg,var(--red),#e0414b);box-shadow:0 8px 22px rgba(200,36,47,.35)}
 footer{margin-top:50px;text-align:center;color:var(--mist);font-size:13px}
 footer em{display:block;font:italic 600 22px var(--serif);color:var(--copper);margin-bottom:6px}
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:#2a8fd6;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
@@ -119,9 +120,9 @@ footer em{display:block;font:italic 600 22px var(--serif);color:var(--copper);ma
 <div class="eyebrow" data-t="mp"></div>
 <h2 data-t="mph"></h2>
 <div class="map">
-<iframe title="Sazan map" src="https://maps.google.com/maps?q=40.970721,69.327375&z=15&hl=ru&output=embed" width="100%" height="320" style="border:0;display:block;filter:saturate(.8) hue-rotate(-8deg) contrast(1.05)" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+<iframe title="Sazan map" src="https://maps.google.com/maps?q=40.970721,69.327375&z=9&hl=ru&output=embed" width="100%" height="320" style="border:0;display:block;filter:saturate(.8) hue-rotate(-8deg) contrast(1.05)" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
 <div class="in"><p class="coords">40.970721, 69.327375 · 40°58′15″N 69°19′39″E</p>
-<div class="row"><a href="https://yandex.uz/maps/-/CXstAHJf" target="_blank" rel="noopener">Yandex</a><a href="https://go.2gis.com/kXVeo" target="_blank" rel="noopener">2GIS</a><a href="https://maps.app.goo.gl/EoC7qLWdaUJ6AKqq5" target="_blank" rel="noopener">Google</a></div></div>
+<div class="row"><a href="https://yandex.uz/maps/-/CXDIvIN7" target="_blank" rel="noopener">Yandex</a><a href="https://go.2gis.com/tu0Bm" target="_blank" rel="noopener">2GIS</a><a href="https://maps.app.goo.gl/xLXVuZ8F1wpjwPPe9" target="_blank" rel="noopener">Google</a></div></div>
 </div>
 </section>
 
@@ -139,7 +140,7 @@ footer em{display:block;font:italic 600 22px var(--serif);color:var(--copper);ma
 
 <section>
 <div class="eyebrow" data-t="rv"></div>
-<div class="rev"><div class="stars">★★★★★</div><p data-t="rvd"></p><a class="btn main" href="https://yandex.uz/maps/-/CXstAHJf" target="_blank" rel="noopener" data-t="rvb"></a></div>
+<div class="rev"><div class="stars">★★★★★</div><p data-t="rvd"></p><div class="revrow"><a href="https://yandex.uz/maps/-/CXDIvIN7" target="_blank" rel="noopener">Yandex</a><a href="https://go.2gis.com/tu0Bm" target="_blank" rel="noopener">2GIS</a><a href="https://maps.app.goo.gl/xLXVuZ8F1wpjwPPe9" target="_blank" rel="noopener">Google</a></div></div>
 </section>
 
 <footer><em data-t="ft"></em>© Сазан · Ташморе</footer>
@@ -148,9 +149,9 @@ footer em{display:block;font:italic 600 22px var(--serif);color:var(--copper);ma
 
 <script>
 var T={
-ru:{sub:"зона отдыха",tag:"Чистый воздух и комфорт на берегу Ташморе. Всего 50 минут от Ташкента.",call:"Позвонить",write:"Написать в Telegram",ny:"Новогодний отсчёт",nyh:"До Нового года",dd:"дней",hh:"часов",mm:"минут",ss:"секунд",ab:"О нас",abh:"Отдых у воды",f1:"Чистый воздух",f1d:"Тишина и свежесть вдали от города",f2:"Берег Ташморе",f2d:"Зона отдыха прямо у воды",f3:"50 минут от Ташкента",f3d:"Легко добраться на выходные",mp:"Как добраться",mph:"Мы на карте",ct:"Связь",cth:"Контакты",tgm:"Telegram: написать нам",tgc:"Telegram-канал",rv:"Отзывы",rvd:"Были у нас? Поделитесь впечатлениями на карте.",rvb:"Читать и оставить отзыв",ft:"С Новым годом!"},
-en:{sub:"recreation area",tag:"Fresh air and comfort on the shore of Tashmore. Just 50 minutes from Tashkent.",call:"Call us",write:"Message on Telegram",ny:"New Year countdown",nyh:"Until the New Year",dd:"days",hh:"hours",mm:"minutes",ss:"seconds",ab:"About us",abh:"Rest by the water",f1:"Clean air",f1d:"Calm and freshness away from the city",f2:"Tashmore shore",f2d:"A recreation area right by the water",f3:"50 min from Tashkent",f3d:"An easy weekend getaway",mp:"Getting here",mph:"Find us on the map",ct:"Get in touch",cth:"Contacts",tgm:"Telegram: message us",tgc:"Telegram channel",rv:"Reviews",rvd:"Visited us? Share your impressions on the map.",rvb:"Read and leave a review",ft:"Happy New Year!"},
-uz:{sub:"dam olish maskani",tag:"Tashmore sohilida toza havo va qulaylik. Toshkentdan atigi 50 daqiqa.",call:"Qoʻngʻiroq qilish",write:"Telegramda yozish",ny:"Yangi yilgacha",nyh:"Yangi yilgacha qoldi",dd:"kun",hh:"soat",mm:"daqiqa",ss:"soniya",ab:"Biz haqimizda",abh:"Suv boʻyida dam oling",f1:"Toza havo",f1d:"Shahardan uzoqda sokinlik va fayz",f2:"Tashmore sohili",f2d:"Aynan suv boʻyidagi dam olish maskani",f3:"Toshkentdan 50 daqiqa",f3d:"Dam olish kunlari uchun qulay",mp:"Qanday borish mumkin",mph:"Xaritada bizni toping",ct:"Aloqa",cth:"Kontaktlar",tgm:"Telegram: bizga yozing",tgc:"Telegram kanal",rv:"Sharhlar",rvd:"Bizda boʻldingizmi? Taassurotlaringizni xaritada ulashing.",rvb:"Oʻqish va sharh qoldirish",ft:"Yangi yil bilan!"}};
+ru:{sub:"зона отдыха",tag:"Чистый воздух и комфорт на берегу Ташморе. Всего 50 минут от Ташкента.",call:"Позвонить",write:"Написать в Telegram",ny:"Новогодний отсчёт",nyh:"До Нового года",dd:"дней",hh:"часов",mm:"минут",ss:"секунд",ab:"О нас",abh:"Отдых у воды",f1:"Чистый воздух",f1d:"Тишина и свежесть вдали от города",f2:"Берег Ташморе",f2d:"Зона отдыха прямо у воды",f3:"50 минут от Ташкента",f3d:"Легко добраться на выходные",mp:"Как добраться",mph:"Мы на карте",ct:"Связь",cth:"Контакты",tgm:"Telegram: написать нам",tgc:"Telegram-канал",rv:"Отзывы",rvd:"Были у нас? Выберите, где оставить отзыв:",rvb:"Читать и оставить отзыв",ft:"С Новым годом!"},
+en:{sub:"recreation area",tag:"Fresh air and comfort on the shore of Tashmore. Just 50 minutes from Tashkent.",call:"Call us",write:"Message on Telegram",ny:"New Year countdown",nyh:"Until the New Year",dd:"days",hh:"hours",mm:"minutes",ss:"seconds",ab:"About us",abh:"Rest by the water",f1:"Clean air",f1d:"Calm and freshness away from the city",f2:"Tashmore shore",f2d:"A recreation area right by the water",f3:"50 min from Tashkent",f3d:"An easy weekend getaway",mp:"Getting here",mph:"Find us on the map",ct:"Get in touch",cth:"Contacts",tgm:"Telegram: message us",tgc:"Telegram channel",rv:"Reviews",rvd:"Visited us? Choose where to leave a review:",rvb:"Read and leave a review",ft:"Happy New Year!"},
+uz:{sub:"dam olish maskani",tag:"Tashmore sohilida toza havo va qulaylik. Toshkentdan atigi 50 daqiqa.",call:"Qoʻngʻiroq qilish",write:"Telegramda yozish",ny:"Yangi yilgacha",nyh:"Yangi yilgacha qoldi",dd:"kun",hh:"soat",mm:"daqiqa",ss:"soniya",ab:"Biz haqimizda",abh:"Suv boʻyida dam oling",f1:"Toza havo",f1d:"Shahardan uzoqda sokinlik va fayz",f2:"Tashmore sohili",f2d:"Aynan suv boʻyidagi dam olish maskani",f3:"Toshkentdan 50 daqiqa",f3d:"Dam olish kunlari uchun qulay",mp:"Qanday borish mumkin",mph:"Xaritada bizni toping",ct:"Aloqa",cth:"Kontaktlar",tgm:"Telegram: bizga yozing",tgc:"Telegram kanal",rv:"Sharhlar",rvd:"Bizda boʻldingizmi? Sharh qoldirish uchun xizmatni tanlang:",rvb:"Oʻqish va sharh qoldirish",ft:"Yangi yil bilan!"}};
 var BRAND={ru:"САЗАН",en:"SAZAN",uz:"SAZAN"};
 var TG="https://t.me/+998998062806";
 function setLang(l){
